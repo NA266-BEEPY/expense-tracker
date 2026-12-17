@@ -1,0 +1,124 @@
+*{
+  box-sizing:border-box;
+}
+
+body{
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #8b5e3c;
+  color: #222;
+}
+
+#root{
+  min-height: 100vh;
+}
+
+.container{
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.balance{
+  background: #173b32;
+  color: white;
+  padding: 30px;
+  border-radius:12px;
+  margin:25px 0;
+}
+
+.summary{
+  display: flex;
+  gap:20px;
+}
+
+.summary div{
+  background:white;
+  padding:25px;
+  border-radius: 12px;
+  flex: 1;
+}
+
+.transactions{
+  background:white;
+  padding:25px;
+  border-radius:12px;
+  margin-top: 25px;
+}
+h2,p {
+  color: black;
+}
+.type{
+  font-weight:bold;
+  color:brown
+}
+.category-summary{
+  background:white;
+  color:#5C4033;
+  padding:20px;
+  border-radius: 10px;
+  margin: 20px 0;
+}
+.category-summary h2{
+  margin-bottom: 15px;
+}
+.category-summary div{
+  display:flex;
+  justify-content:space-between;
+  padding:10px 0;
+  border-bottom:1px solid #eee;
+}
+.income{
+  color:green;
+  font-weight:bold;
+}
+.expense{
+  color:red;
+  font-weight:bold;
+}
+.filters{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  margin:15px 0;
+}
+.filters button{
+  background-color:#5C4033;
+  color:white;
+  border:none;
+  padding:10px 15px;
+  border-radius:6px;
+  cursor:pointer;
+}
+.filters button:hover{
+  background-color:#8B5E3C;
+}
+input[placeholder="Search transactions..."]{
+  width:100%;
+  padding:12px;
+  border:1px solid#ccc;
+  border-radius:6px;
+  margin:10px 0 20px;
+  box-sizing:border-box;
+  font-size:16px;
+}
+@media(max-width:600px){
+  .container{
+    width:95%;
+    padding:10px;
+  }
+
+.summary{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:15px;
+}
+.filters button{
+  flex:1;
+}
+
+input,select,button{
+  max-width:100%;
+}
+
+}
